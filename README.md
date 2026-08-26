@@ -1,1 +1,1 @@
-# REASME.md = Explain the project, features, usages and etc..
+# README.md = Explain the project, features, usages and etc..
